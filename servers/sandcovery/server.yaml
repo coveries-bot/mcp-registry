@@ -1,0 +1,23 @@
+name: sandcovery
+type: remote
+meta:
+  category: devops
+  tags:
+    - devops
+    - sandboxes
+    - code-execution
+    - remote
+about:
+  title: Sandcovery
+  description: Create sandboxes on many providers through one API, run commands in them, and destroy them.
+  icon: https://www.sandcovery.com/logo.svg
+remote:
+  transport_type: streamable-http
+  url: https://www.sandcovery.com/api/mcp
+  headers:
+    Authorization: "Bearer ${SANDCOVERY_API_KEY}"
+config:
+  secrets:
+    - name: sandcovery.api_key
+      env: SANDCOVERY_API_KEY
+      example: <YOUR_API_KEY>
